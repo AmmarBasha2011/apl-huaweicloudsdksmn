@@ -1,0 +1,20 @@
+{
+  "name": "huaweicloudsdksmn",
+  "package": "huaweicloudsdksmn",
+  "version": "1.0.0",
+  "title": "مكتبة huaweicloudsdksmn — مكتبة huaweicloudsdksmn للغة APL للغة APL",
+  "description": "مكتبة huaweicloudsdksmn للغة APL. كلمات عربية للغة APL تلف حزمة huaweicloudsdksmn.",
+  "entry": "huaweicloudsdksmn_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "huaweicloudsdksmn"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "huaweicloudsdksmn"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-huaweicloudsdksmn"
+}
