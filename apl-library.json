@@ -3,7 +3,7 @@
  "package": "huaweicloudsdksmn",
  "version": "1.0.0",
  "title": "مكتبة huaweicloudsdksmn للغة APL",
- "description": "مكتبة huaweicloudsdksmn للغة APL. كلمات عربية للغة APL تلف حزمة huaweicloudsdksmn.",
+ "description": "إشعارات الرسائل السحابية SMN من هواوي بأسماء عربية: المناطق والعميل غير المتزامن.",
  "entry": "huaweicloudsdksmn_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
